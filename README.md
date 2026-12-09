@@ -4,7 +4,7 @@ A five-year Excel model for a UR20-based palletizing cell in a hypothetical Swed
 
 **Version 0.2 | August 2026 | SEK**
 
-[Download the workbook](Cobot_ROI_Model_v0.2.xlsx) · [Executive summary](Cobot_ROI_Executive_Summary.md) · [Model guide](docs/model-guide.md) · [Interactive page source](index.html)
+[Download the workbook](Cobot_ROI_Model_v0.2.xlsx) · [Executive summary](Cobot_ROI_Executive_Summary.md) · [Model guide](docs/model-guide.md) · [Interactive website](https://mrling05.github.io/cobot-roi-decision-model/)
 
 ![Base-case dashboard with investment returns and technical checks](assets/executive_dashboard.png)
 
